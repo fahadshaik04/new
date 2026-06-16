@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaForge PC – Build Your Battlestation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-brand">
+            <span class="nav-icon">🖥️</span>
+            <span>NovaForge PC</span>
+        </div>
+        <ul class="nav-links">
+            <li onclick="scrollToSection('home')">Home</li>
+            <li onclick="scrollToSection('builds')">PC Builds</li>
+            <li onclick="scrollToSection('specs')">Compare Specs</li>
+            <li onclick="scrollToSection('cart')">Cart</li>
+        </ul>
+        <button class="nav-cta" onclick="scrollToSection('builds')">Shop Builds</button>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-eyebrow">RGB Inside · Power Outside</p>
+            <h1>Built to win. Priced to game.</h1>
+            <p class="hero-sub">
+                NovaForge PCs are hand-assembled, stress-tested, and tuned for
+                144+ FPS performance — whether you're climbing ranked or
+                streaming to thousands.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('builds')">Browse PC Builds</button>
+                <button class="btn-outline" onclick="scrollToSection('specs')">Compare Specs</button>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-num">6</span>
+                <span class="stat-lbl">PC Builds</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-num">3 Yr</span>
+                <span class="stat-lbl">Warranty</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-num">★ 4.8</span>
+                <span class="stat-lbl">Gamer Rating</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-num">240Hz</span>
+                <span class="stat-lbl">Max Supported</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="notice-banner">
+        ⚡ &nbsp;<strong>Flash Sale:</strong> Free RGB fan kit on all builds above $1500. Offer ends this weekend.
+    </div>
+
+    <section class="section" id="builds">
+        <div class="section-header">
+            <p class="section-eyebrow">The Lineup</p>
+            <h2>Gaming PC Builds</h2>
+            <p class="section-sub">Pick a tier based on your budget and target frame rate.</p>
+        </div>
+        <div class="builds-grid">
+
+            <div class="item-card" data-name="Starter Striker" data-price="799" data-tier="entry">
+                <div class="tier-tag tier-entry">Entry</div>
+                <div class="item-icon">🎮</div>
+                <h3>Starter Striker</h3>
+                <p class="item-desc">Smooth 1080p gaming for esports titles and casual play.</p>
+                <div class="item-specs">
+                    <span>🧠 Ryzen 5 5600</span>
+                    <span>🎨 RTX 4060</span>
+                    <span>💾 16GB RAM</span>
+                    <span>💽 1TB NVMe SSD</span>
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">$799</span>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="item-card" data-name="Frostline 1080p" data-price="999" data-tier="entry">
+                <div class="tier-tag tier-entry">Entry</div>
+                <div class="item-icon">❄️</div>
+                <h3>Frostline 1080p</h3>
+                <p class="item-desc">Quiet liquid-cooled build for high-refresh 1080p gaming.</p>
+                <div class="item-specs">
+                    <span>🧠 Core i5-13400F</span>
+                    <span>🎨 RTX 4060 Ti</span>
+                    <span>💾 16GB RAM</span>
+                    <span>💽 1TB NVMe SSD</span>
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">$999</span>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="item-card" data-name="Vortex 1440p" data-price="1499" data-tier="mid">
+                <div class="tier-tag tier-mid">Mid-Range</div>
+                <div class="item-icon">🌀</div>
+                <h3>Vortex 1440p</h3>
+                <p class="item-desc">High-refresh 1440p performance for competitive ranked play.</p>
+                <div class="item-specs">
+                    <span>🧠 Ryzen 7 7700X</span>
+                    <span>🎨 RTX 4070 Super</span>
+                    <span>💾 32GB RAM</span>
+                    <span>💽 1TB NVMe SSD</span>
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">$1,499</span>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="item-card" data-name="Eclipse Streamer Rig" data-price="1899" data-tier="mid">
+                <div class="tier-tag tier-mid">Mid-Range</div>
+                <div class="item-icon">📡</div>
+                <h3>Eclipse Streamer Rig</h3>
+                <p class="item-desc">Built for streaming and gaming at once — capture card ready.</p>
+                <div class="item-specs">
+                    <span>🧠 Core i7-14700F</span>
+                    <span>🎨 RTX 4070 Ti</span>
+                    <span>💾 32GB RAM</span>
+                    <span>💽 2TB NVMe SSD</span>
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">$1,899</span>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="item-card" data-name="Titan 4K Beast" data-price="2799" data-tier="high">
+                <div class="tier-tag tier-high">High-End</div>
+                <div class="item-icon">🦾</div>
+                <h3>Titan 4K Beast</h3>
+                <p class="item-desc">Maxed-out 4K gaming with ray tracing on every setting.</p>
+                <div class="item-specs">
+                    <span>🧠 Ryzen 9 7950X3D</span>
+                    <span>🎨 RTX 4080 Super</span>
+                    <span>💾 32GB RAM</span>
+                    <span>💽 2TB NVMe SSD</span>
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">$2,799</span>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="item-card" data-name="Singularity Extreme" data-price="3999" data-tier="extreme">
+                <div class="tier-tag tier-extreme">Extreme</div>
+                <div class="item-icon">🌌</div>
+                <h3>Singularity Extreme</h3>
+                <p class="item-desc">No-compromise flagship rig for 4K/240Hz and full ray tracing.</p>
+                <div class="item-specs">
+                    <span>🧠 Core i9-14900K</span>
+                    <span>🎨 RTX 4090</span>
+                    <span>💾 64GB RAM</span>
+                    <span>💽 4TB NVMe SSD</span>
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">$3,999</span>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section section-alt" id="specs">
+        <div class="section-header">
+            <p class="section-eyebrow">Know Before You Buy</p>
+            <h2>Compare Specs</h2>
+            <p class="section-sub">A quick side-by-side of every build.</p>
+        </div>
+        <div class="table-wrapper">
+            <table class="specs-table">
+                <thead>
+                    <tr>
+                        <th>Build</th>
+                        <th>CPU</th>
+                        <th>GPU</th>
+                        <th>RAM</th>
+                        <th>Storage</th>
+                        <th>Best For</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Starter Striker</td>
+                        <td>Ryzen 5 5600</td>
+                        <td>RTX 4060</td>
+                        <td>16GB</td>
+                        <td>1TB NVMe</td>
+                        <td>1080p Esports</td>
+                    </tr>
+                    <tr>
+                        <td>Frostline 1080p</td>
+                        <td>Core i5-13400F</td>
+                        <td>RTX 4060 Ti</td>
+                        <td>16GB</td>
+                        <td>1TB NVMe</td>
+                        <td>1080p High Refresh</td>
+                    </tr>
+                    <tr>
+                        <td>Vortex 1440p</td>
+                        <td>Ryzen 7 7700X</td>
+                        <td>RTX 4070 Super</td>
+                        <td>32GB</td>
+                        <td>1TB NVMe</td>
+                        <td>1440p Competitive</td>
+                    </tr>
+                    <tr>
+                        <td>Eclipse Streamer Rig</td>
+                        <td>Core i7-14700F</td>
+                        <td>RTX 4070 Ti</td>
+                        <td>32GB</td>
+                        <td>2TB NVMe</td>
+                        <td>Streaming + Gaming</td>
+                    </tr>
+                    <tr>
+                        <td>Titan 4K Beast</td>
+                        <td>Ryzen 9 7950X3D</td>
+                        <td>RTX 4080 Super</td>
+                        <td>32GB</td>
+                        <td>2TB NVMe</td>
+                        <td>4K Ray Tracing</td>
+                    </tr>
+                    <tr>
+                        <td>Singularity Extreme</td>
+                        <td>Core i9-14900K</td>
+                        <td>RTX 4090</td>
+                        <td>64GB</td>
+                        <td>4TB NVMe</td>
+                        <td>4K / 240Hz Flagship</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="section" id="cart">
+        <div class="section-header">
+            <p class="section-eyebrow">Your Build</p>
+            <h2>Shopping Cart</h2>
+            <p class="section-sub">Review your selected PCs before checkout.</p>
+        </div>
+        <div class="cart-wrapper">
+            <div class="cart-box">
+                <ul id="cartList" class="cart-list">
+                    <li class="cart-empty" id="cartEmptyMsg">Your cart is empty. Add a PC build from above!</li>
+                </ul>
+                <div class="cart-total-row">
+                    <span>Total</span>
+                    <span id="cartTotal">$0</span>
+                </div>
+                <button id="checkoutButton">Checkout</button>
+                <div id="checkoutMsg" class="checkout-msg hidden">
+                    ✅ Order placed! Your rig is being assembled and stress-tested before shipping.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <h3>🖥️ NovaForge PC</h3>
+                <p>Hand-built. Stress-tested.<br>Shipped ready to game.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li onclick="scrollToSection('home')">Home</li>
+                    <li onclick="scrollToSection('builds')">PC Builds</li>
+                    <li onclick="scrollToSection('specs')">Compare Specs</li>
+                    <li onclick="scrollToSection('cart')">Cart</li>
+                </ul>
+            </div>
+            <div class="footer-support">
+                <h4>Support</h4>
+                <p class="support-line">🛠️ 3-Year Parts Warranty</p>
+                <p class="support-line">🚚 Free Shipping Over $999</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© NovaForge PC · Built with HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
